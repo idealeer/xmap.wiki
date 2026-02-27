@@ -1,4 +1,7 @@
-Welcome to the xmap wiki!中文版wiki见[此处](https://github.com/idealeer/xmap/tree/master/wiki/zh)。
+Welcome to the xmap wiki!
+🌐 Language:
+- English (default)
+- [中文](https://github.com/idealeer/xmap/tree/master/wiki/zh)
 # XMap: A Fast IPv6 & IPv4 Network Scanner
 
 XMap is a fast network scanner designed for performing Internet-wide IPv6 & IPv4 network research scanning.
