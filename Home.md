@@ -1,5 +1,4 @@
 Welcome to the xmap wiki!<br>
-Language:
 - English (default)
 - [中文](https://github.com/idealeer/xmap/tree/master/wiki/zh)
 # XMap: A Fast IPv6 & IPv4 Network Scanner
